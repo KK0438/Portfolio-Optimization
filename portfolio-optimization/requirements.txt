@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+plotly
+streamlit
+openpyxl
+matplotlib
+seaborn
+pytest
+notebook
+yfinance
